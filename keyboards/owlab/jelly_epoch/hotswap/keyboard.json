@@ -7,7 +7,7 @@
         "vid": "0x4F53",
         "pid": "0x4A4C",
         "device_version": "0.0.1",
-        "force_nkro": true
+        "force_nkro": false
     },
     "features": {
         "bootmagic": true,

@@ -12,7 +12,7 @@
         "command": true,
         "extrakey": true,
         "mousekey": true,
-        "nkro": true
+        "nkro": false
     },
     "rgb_matrix": {
         "animations": {

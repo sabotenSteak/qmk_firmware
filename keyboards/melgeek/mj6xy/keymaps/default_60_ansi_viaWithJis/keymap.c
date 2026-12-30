@@ -50,3 +50,12 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
         KC_NO,            KC_NO,   KC_NO,   KC_NO,   KC_NO,   KC_NO,   KC_NO,   KC_NO,   KC_NO,   KC_NO,   KC_NO,            KC_NO,  
         TG(0),   KC_NO,   KC_NO,                              KC_NO,                              KC_NO,   KC_NO,   KC_NO,   KC_NO),     
 };
+
+ //以下追加(JIS対応)
+bool process_record_user(uint16_t keycode, keyrecord_t *record) {
+  bool continue_process = process_record_user_jtu(keycode, record);
+  if (continue_process == false) {
+    return false;
+  }
+  return true;
+}
